@@ -39,7 +39,9 @@ npx wrangler login
 npm run deploy
 ```
 
-Wrangler prints the `*.workers.dev` URL. You can add a custom domain in the Cloudflare dashboard.
+The site is served at https://clipboard.quartierlabs.com, set under `routes` in `wrangler.jsonc`.
+To deploy your own copy, change that address to a domain in your Cloudflare account, or remove `routes`
+to use only the `*.workers.dev` URL.
 
 ## Credits
 
