@@ -4,7 +4,8 @@
   "description": "Cross-device clipboard: paste on one device, see it on the other.",
   "scripts": {
     "dev": "wrangler dev",
-    "deploy": "wrangler deploy"
+    "deploy": "wrangler deploy",
+    "deploy:short-link": "wrangler deploy -c redirect/wrangler.jsonc"
   },
   "devDependencies": {
     "wrangler": "^4.169.0"

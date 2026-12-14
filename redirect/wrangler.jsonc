@@ -1,0 +1,12 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "clipboard-short-link",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  // clipy.cc must be a zone in the same Cloudflare account. Wrangler creates the DNS record.
+  "routes": [
+    { "pattern": "clipy.cc", "custom_domain": true },
+    { "pattern": "www.clipy.cc", "custom_domain": true }
+  ],
+  "workers_dev": false
+}

@@ -44,3 +44,9 @@ Wrangler prints the `*.workers.dev` URL. You can add a custom domain in the Clou
 ## Credits
 
 QR codes are drawn with [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) by Kazuhiko Arase (MIT), vendored in `public/vendor/qrcode.js`.
+
+## Short link
+
+`redirect/` is a tiny separate Worker that sends https://clipy.cc (and www.clipy.cc) to
+https://clipboard.quartierlabs.com, keeping the path, query and `#CODE`. Deploy it with
+`npm run deploy:short-link` once clipy.cc is a zone in the same Cloudflare account.
